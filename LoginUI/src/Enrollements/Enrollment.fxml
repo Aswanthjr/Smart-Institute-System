@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Enrollements.EnrollmentController">
+   <children>
+      <AnchorPane prefHeight="500.0" prefWidth="800.0">
+         <children>
+            <AnchorPane layoutY="43.0" prefHeight="458.0" prefWidth="167.0" styleClass="side-nav" stylesheets="@../Dashboard/Dashboard.css">
+               <children>
+                  <VBox layoutX="1.0" prefHeight="304.0" prefWidth="177.0">
+                     <children>
+                        <Button fx:id="btnDashboard" graphicTextGap="15.0" mnemonicParsing="false" onAction="#btnDashboardClicked" prefHeight="43.0" prefWidth="180.0" styleClass="side-nav" text="Dashboard" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Times New Roman" size="15.0" />
+                           </font>
+                           <graphic>
+                              <FontAwesomeIcon fill="#e7eaf5" glyphName="TACHOMETER" size="26" translateX="-5.0" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="btnCourses" graphicTextGap="15.0" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#btnCourseClicked" prefHeight="43.0" prefWidth="182.0" styleClass="side-nav" text="Courses" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Times New Roman" size="15.0" />
+                           </font>
+                           <graphic>
+                              <FontAwesomeIcon fill="#e7eaf5" glyphName="BOOK" size="26" translateX="-12.0" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="btnBatches" graphicTextGap="15.0" layoutX="10.0" layoutY="53.0" mnemonicParsing="false" onAction="#btnBatchesClicked" prefHeight="43.0" prefWidth="181.0" styleClass="side-nav" text="Batches" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Times New Roman" size="15.0" />
+                           </font>
+                           <graphic>
+                              <FontAwesomeIcon fill="#e7eaf5" glyphName="CLIPBOARD" size="26" translateX="-12.0" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="btnStudents" graphicTextGap="15.0" layoutX="10.0" layoutY="139.0" mnemonicParsing="false" onAction="#btnStudentsClicked" prefHeight="43.0" prefWidth="194.0" styleClass="side-nav" text="Students" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Times New Roman" size="15.0" />
+                           </font>
+                           <graphic>
+                              <FontAwesomeIcon fill="#e7eaf5" glyphName="USERS" size="26" textAlignment="JUSTIFY" translateX="-11.0" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="btnEnrollments" graphicTextGap="15.0" layoutX="10.0" layoutY="182.0" mnemonicParsing="false" onAction="#btnEnrollmentsClicked" prefHeight="43.0" prefWidth="196.0" styleClass="side-nav" stylesheets="@../Dashboard/Dashboard.css" text="Enrollments" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Times New Roman" size="15.0" />
+                           </font>
+                           <graphic>
+                              <FontAwesomeIcon fill="#e7eaf5" glyphName="LIST_ALT" size="26" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="btnReports" graphicTextGap="15.0" layoutX="10.0" layoutY="225.0" mnemonicParsing="false" onAction="#btnReportsClicked" prefHeight="43.0" prefWidth="192.0" styleClass="side-nav" text="Reports" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Times New Roman" size="15.0" />
+                           </font>
+                           <graphic>
+                              <FontAwesomeIcon fill="#e7eaf5" glyphName="LINE_CHART" size="26" translateX="-10.0" />
+                           </graphic>
+                        </Button>
+                     </children>
+                  </VBox>
+                  <Button layoutX="-1.0" layoutY="250.0" mnemonicParsing="false" prefHeight="209.0" prefWidth="178.0" styleClass="side-nav" />
+                  <ImageView fitWidth="150.0" layoutX="14.0" layoutY="287.0" pickOnBounds="true" preserveRatio="true" style="-fx-blend-mode: screen;">
+                     <image>
+                        <Image url="@../img/img1.jpeg" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+            <AnchorPane prefHeight="43.0" prefWidth="800.0" stylesheets="@../Dashboard/Dashboard.css">
+               <children>
+                  <Label layoutX="62.0" layoutY="13.0" text="Enrollments" textFill="#56658a">
+                     <font>
+                        <Font name="Arial Black" size="13.0" />
+                     </font>
+                  </Label>
+                  <FontAwesomeIcon fill="#56658a" glyphName="COG" layoutX="659.0" layoutY="32.0" size="30" />
+                  <FontAwesomeIcon fill="#56658a" glyphName="COMMENT" layoutX="708.0" layoutY="32.0" size="30" />
+                  <FontAwesomeIcon fx:id="fntBack" fill="#56658a" glyphName="SIGN_OUT" layoutX="758.0" layoutY="32.0" onMouseClicked="#fntBackClicked" size="30" />
+                  <FontAwesomeIcon fill="#56658a" glyphName="LIST_ALT" layoutX="22.0" layoutY="32.0" size="26" />
+               </children>
+            </AnchorPane>
+            <AnchorPane layoutX="169.0" layoutY="43.0" prefHeight="458.0" prefWidth="630.0" styleClass="content" stylesheets="@../Dashboard/Dashboard.css">
+               <children>
+                  <FontAwesomeIcon fill="#d0cece" glyphName="SEARCH" layoutX="33.0" layoutY="37.0" size="15" textAlignment="CENTER" />
+                  <AnchorPane layoutX="114.0" layoutY="25.0" prefHeight="378.0" prefWidth="420.0" style="-fx-background-color: white; -fx-background-radius: 15;">
+                     <children>
+                        <ComboBox fx:id="cmbStudent" layoutX="34.0" layoutY="65.0" prefHeight="43.0" prefWidth="354.0" promptText="Select Student" />
+                        <Button fx:id="enrollStudent" layoutX="34.0" layoutY="304.0" mnemonicParsing="false" onAction="#enrollStudent" prefHeight="37.0" prefWidth="354.0" style="-fx-background-color: yellow;" text="Enroll Student">
+                           <font>
+                              <Font name="Bauhaus 93" size="13.0" />
+                           </font>
+                        </Button>
+                        <HBox prefHeight="43.0" prefWidth="420.0">
+                           <children>
+                              <Label prefWidth="107.0" text="Enrollments" translateX="30.0" translateY="10.0">
+                                 <font>
+                                    <Font name="System Bold" size="19.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </HBox>
+                        <Separator layoutY="43.0" prefHeight="3.0" prefWidth="421.0" />
+                        <ComboBox fx:id="cmbBatch" layoutX="34.0" layoutY="130.0" prefHeight="43.0" prefWidth="354.0" promptText="Select Batch" />
+                        <AnchorPane layoutX="34.0" layoutY="180.0" prefHeight="113.0" prefWidth="354.0" style="-fx-background-color: lightblue;">
+                           <children>
+                              <HBox prefHeight="43.0" prefWidth="354.0" style="-fx-background-radius: 10; -fx-border-style: none;" styleClass="content">
+                                 <children>
+                                    <Label prefWidth="107.0" text="Fee" translateX="15.0" translateY="10.0">
+                                       <font>
+                                          <Font name="System Bold" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="lblFee" alignment="CENTER" contentDisplay="RIGHT" layoutX="11.0" layoutY="11.0" prefWidth="107.0" translateX="125.0" translateY="10.0">
+                                       <font>
+                                          <Font name="System Bold" size="15.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </HBox>
+                              <ComboBox fx:id="cmbPayment" layoutX="213.0" layoutY="65.0" prefHeight="25.0" prefWidth="121.0" />
+                              <Label layoutX="21.0" layoutY="69.0" prefWidth="107.0" text="Payment Mode">
+                                 <font>
+                                    <Font name="System Bold" size="12.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </AnchorPane>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

@@ -1,0 +1,22 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+
+}
+
+.side-nav{
+    -fx-background-color: darkblue;
+}
+
+.side-nav:hover{
+    -fx-background-color: linear-gradient(to bottom right,#6a9ae7,#426fb1);
+    -fx-cursor: hand;
+    
+}
+
+.content{
+    -fx-border-color: lightgrey;
+    -fx-background-color: lightgrey;
+}

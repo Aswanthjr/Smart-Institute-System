@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Batches.AddBatchesController">
+   <children>
+      <AnchorPane prefHeight="500.0" prefWidth="800.0">
+         <children>
+            <AnchorPane layoutY="43.0" prefHeight="458.0" prefWidth="167.0" styleClass="side-nav" stylesheets="@../Dashboard/Dashboard.css">
+               <children>
+                  <Button layoutX="-1.0" layoutY="250.0" mnemonicParsing="false" prefHeight="209.0" prefWidth="178.0" styleClass="side-nav" />
+                  <ImageView fitWidth="150.0" layoutX="14.0" layoutY="287.0" pickOnBounds="true" preserveRatio="true" style="-fx-blend-mode: screen;">
+                     <image>
+                        <Image url="@../img/img1.jpeg" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+            <AnchorPane prefHeight="43.0" prefWidth="800.0" stylesheets="@../Dashboard/Dashboard.css">
+               <children>
+                  <Label layoutX="62.0" layoutY="13.0" text="Batch Management" textFill="#56658a">
+                     <font>
+                        <Font name="Arial Black" size="13.0" />
+                     </font>
+                  </Label>
+                  <FontAwesomeIcon fill="#56658a" glyphName="COG" layoutX="659.0" layoutY="32.0" size="30" />
+                  <FontAwesomeIcon fill="#56658a" glyphName="COMMENT" layoutX="708.0" layoutY="32.0" size="30" />
+                  <FontAwesomeIcon fill="#56658a" glyphName="SIGN_OUT" layoutX="758.0" layoutY="32.0" size="30" />
+                  <FontAwesomeIcon fill="#56658a" glyphName="CLIPBOARD" layoutX="22.0" layoutY="32.0" size="26" />
+               </children>
+            </AnchorPane>
+            <AnchorPane layoutX="169.0" layoutY="43.0" prefHeight="458.0" prefWidth="630.0" styleClass="content" stylesheets="@../Dashboard/Dashboard.css">
+               <children>
+                  <FontAwesomeIcon fill="#d0cece" glyphName="SEARCH" layoutX="33.0" layoutY="37.0" size="15" textAlignment="CENTER" />
+                  <ComboBox fx:id="cmbCourse" layoutX="141.0" layoutY="48.0" prefWidth="150.0" promptText="id" />
+                  <ComboBox fx:id="cmbDays" layoutX="141.0" layoutY="166.0" prefWidth="150.0" promptText="Class Days" />
+                  <Button fx:id="btnSave" layoutX="14.0" layoutY="329.0" mnemonicParsing="false" onAction="#btnSaveOnClicked" prefHeight="43.0" prefWidth="174.0" text="Save/Add Batch" />
+                  <TextField fx:id="txtBatchCode" layoutX="141.0" layoutY="12.0" promptText="123" />
+                  <Label layoutX="23.0" layoutY="16.0" text="Batch Code - ">
+                     <font>
+                        <Font name="Berlin Sans FB" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="23.0" layoutY="52.0" text="Course  Id- ">
+                     <font>
+                        <Font name="Berlin Sans FB" size="15.0" />
+                     </font>
+                  </Label>
+                  <DatePicker fx:id="dpStart" layoutX="141.0" layoutY="87.0" />
+                  <Label layoutX="23.0" layoutY="91.0" text="Start Date - ">
+                     <font>
+                        <Font name="Berlin Sans FB" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="23.0" layoutY="132.0" text="End Date - ">
+                     <font>
+                        <Font name="Berlin Sans FB" size="15.0" />
+                     </font>
+                  </Label>
+                  <DatePicker fx:id="dpEnd" layoutX="141.0" layoutY="128.0" />
+                  <Label layoutX="23.0" layoutY="170.0" text="Class Days - ">
+                     <font>
+                        <Font name="Berlin Sans FB" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="23.0" layoutY="208.0" text="Class Time - ">
+                     <font>
+                        <Font name="Berlin Sans FB" size="15.0" />
+                     </font>
+                  </Label>
+                  <ComboBox fx:id="cmbMode" layoutX="141.0" layoutY="240.0" prefWidth="150.0" promptText="Mode" />
+                  <Label layoutX="24.0" layoutY="244.0" text="Class Mode - ">
+                     <font>
+                        <Font name="Berlin Sans FB" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="24.0" layoutY="278.0" text="Batch Duration - ">
+                     <font>
+                        <Font name="Berlin Sans FB" size="15.0" />
+                     </font>
+                  </Label>
+                  <ComboBox fx:id="cmbFaculty" layoutX="466.0" layoutY="64.0" prefWidth="150.0" promptText="Faculty/Mentor" />
+                  <Label layoutX="348.0" layoutY="68.0" text="Faculty - ">
+                     <font>
+                        <Font name="Berlin Sans FB" size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="348.0" layoutY="104.0" text="Max Students - ">
+                     <font>
+                        <Font name="Berlin Sans FB" size="15.0" />
+                     </font>
+                  </Label>
+                  <ComboBox fx:id="cmbStatus" layoutX="466.0" layoutY="141.0" prefWidth="150.0" promptText="Batch Status" />
+                  <Label layoutX="348.0" layoutY="145.0" text="Status - ">
+                     <font>
+                        <Font name="Berlin Sans FB" size="15.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="btnClear" layoutX="224.0" layoutY="329.0" mnemonicParsing="false" onAction="#btnClearOnClicked" prefHeight="43.0" prefWidth="174.0" text="Clear" />
+                  <Button fx:id="btnCancel" layoutX="434.0" layoutY="329.0" mnemonicParsing="false" onAction="#btnCancelOnClicked" prefHeight="43.0" prefWidth="174.0" text="Cancel" />
+                  <TextField fx:id="txtMax" layoutX="467.0" layoutY="100.0" promptText="0" />
+                  <ComboBox fx:id="cmbTime" layoutX="141.0" layoutY="204.0" prefWidth="150.0" promptText="time" />
+                  <ComboBox fx:id="cmbDuration" layoutX="141.0" layoutY="274.0" prefWidth="150.0" promptText="Duration" />
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

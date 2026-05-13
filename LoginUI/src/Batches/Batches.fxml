@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Batches.BatchesController">
+   <children>
+      <AnchorPane prefHeight="500.0" prefWidth="800.0">
+         <children>
+            <AnchorPane layoutY="43.0" prefHeight="458.0" prefWidth="167.0" styleClass="side-nav" stylesheets="@../Dashboard/Dashboard.css">
+               <children>
+                  <VBox layoutX="1.0" prefHeight="304.0" prefWidth="177.0">
+                     <children>
+                        <Button fx:id="btnDashboard" graphicTextGap="15.0" mnemonicParsing="false" onAction="#btnDashboardClicked" prefHeight="43.0" prefWidth="180.0" styleClass="side-nav" text="Dashboard" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Times New Roman" size="15.0" />
+                           </font>
+                           <graphic>
+                              <FontAwesomeIcon fill="#e7eaf5" glyphName="TACHOMETER" size="26" translateX="-5.0" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="btnCourses" graphicTextGap="15.0" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#btnCourseClicked" prefHeight="43.0" prefWidth="182.0" styleClass="side-nav" text="Courses" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Times New Roman" size="15.0" />
+                           </font>
+                           <graphic>
+                              <FontAwesomeIcon fill="#e7eaf5" glyphName="BOOK" size="26" translateX="-12.0" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="btnBatches" graphicTextGap="15.0" layoutX="10.0" layoutY="53.0" mnemonicParsing="false" onAction="#btnBatchesClicked" prefHeight="43.0" prefWidth="181.0" styleClass="side-nav" text="Batches" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Times New Roman" size="15.0" />
+                           </font>
+                           <graphic>
+                              <FontAwesomeIcon fill="#e7eaf5" glyphName="CLIPBOARD" size="26" translateX="-12.0" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="btnStudents" graphicTextGap="15.0" layoutX="10.0" layoutY="139.0" mnemonicParsing="false" onAction="#btnStudentsClicked" prefHeight="43.0" prefWidth="194.0" styleClass="side-nav" text="Students" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Times New Roman" size="15.0" />
+                           </font>
+                           <graphic>
+                              <FontAwesomeIcon fill="#e7eaf5" glyphName="USERS" size="26" textAlignment="JUSTIFY" translateX="-11.0" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="btnEnrollments" graphicTextGap="15.0" layoutX="10.0" layoutY="182.0" mnemonicParsing="false" onAction="#btnEnrollmentsClicked" prefHeight="43.0" prefWidth="196.0" styleClass="side-nav" stylesheets="@../Dashboard/Dashboard.css" text="Enrollments" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Times New Roman" size="15.0" />
+                           </font>
+                           <graphic>
+                              <FontAwesomeIcon fill="#e7eaf5" glyphName="LIST_ALT" size="26" />
+                           </graphic>
+                        </Button>
+                        <Button fx:id="btnReports" graphicTextGap="15.0" layoutX="10.0" layoutY="225.0" mnemonicParsing="false" onAction="#btnReportsClicked" prefHeight="43.0" prefWidth="192.0" styleClass="side-nav" text="Reports" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Times New Roman" size="15.0" />
+                           </font>
+                           <graphic>
+                              <FontAwesomeIcon fill="#e7eaf5" glyphName="LINE_CHART" size="26" translateX="-10.0" />
+                           </graphic>
+                        </Button>
+                     </children>
+                  </VBox>
+                  <Button layoutX="-1.0" layoutY="250.0" mnemonicParsing="false" prefHeight="209.0" prefWidth="178.0" styleClass="side-nav" />
+                  <ImageView fitWidth="150.0" layoutX="14.0" layoutY="287.0" pickOnBounds="true" preserveRatio="true" style="-fx-blend-mode: screen;">
+                     <image>
+                        <Image url="@../img/img1.jpeg" />
+                     </image>
+                  </ImageView>
+               </children>
+            </AnchorPane>
+            <AnchorPane prefHeight="43.0" prefWidth="800.0" stylesheets="@../Dashboard/Dashboard.css">
+               <children>
+                  <Label layoutX="62.0" layoutY="13.0" text="Batch Management" textFill="#56658a">
+                     <font>
+                        <Font name="Arial Black" size="13.0" />
+                     </font>
+                  </Label>
+                  <FontAwesomeIcon fill="#56658a" glyphName="COG" layoutX="659.0" layoutY="32.0" size="30" />
+                  <FontAwesomeIcon fill="#56658a" glyphName="COMMENT" layoutX="708.0" layoutY="32.0" size="30" />
+                  <FontAwesomeIcon fx:id="fntBack" fill="#56658a" glyphName="SIGN_OUT" layoutX="758.0" layoutY="32.0" onMouseClicked="#fntBackClicked" size="30" />
+                  <FontAwesomeIcon fill="#56658a" glyphName="CLIPBOARD" layoutX="22.0" layoutY="32.0" size="26" />
+               </children>
+            </AnchorPane>
+            <AnchorPane layoutX="169.0" layoutY="43.0" prefHeight="458.0" prefWidth="630.0" styleClass="content" stylesheets="@../Dashboard/Dashboard.css">
+               <children>
+                  <FontAwesomeIcon fill="#d0cece" glyphName="SEARCH" layoutX="33.0" layoutY="37.0" size="15" textAlignment="CENTER" />
+                  <TableView fx:id="table" layoutX="13.0" layoutY="72.0" prefHeight="359.0" prefWidth="608.0">
+                     <columns>
+                        <TableColumn fx:id="colBatch" prefWidth="75.0" text="Batch Code" />
+                        <TableColumn fx:id="colCourse" prefWidth="168.0" text="Course" />
+                        <TableColumn fx:id="colStart" prefWidth="74.0" text="Start Date" />
+                        <TableColumn fx:id="colTime" prefWidth="75.0" text="Time" />
+                        <TableColumn fx:id="colFaculty" prefWidth="75.0" text="Faculty" />
+                        <TableColumn fx:id="colStatus" prefWidth="75.0" text="Status" />
+                     </columns>
+                     <columnResizePolicy>
+                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                     </columnResizePolicy>
+                  </TableView>
+                  <Button fx:id="btnAddBatch" layoutX="435.0" layoutY="18.0" mnemonicParsing="false" onAction="#btnAddBatchClicked" prefHeight="43.0" prefWidth="164.0" text="Add Batch">
+                     <font>
+                        <Font name="Arial Black" size="12.0" />
+                     </font>
+                  </Button>
+                  <FontAwesomeIcon glyphName="PLUS" layoutX="460.0" layoutY="44.0" size="15" />
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

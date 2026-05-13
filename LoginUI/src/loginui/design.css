@@ -1,0 +1,52 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 5 Feb, 2026, 2:32:32 PM
+    Author     : admin
+*/
+
+.login-bg{
+    -fx-background-color: linear-gradient(to bottom right,#6a9ae7,#426fb1);
+}
+
+
+.login-card{
+    -fx-background-color: #30363f;
+    
+}
+
+.login-text-area{
+    -fx-background-color: #eeeee4;
+    -fx-background-radius: 15px;
+    -fx-border-radius: 15px;
+} 
+
+.login-button{
+    -fx-background-color: goldenrod;
+    -fx-background-radius: 15px;
+    -fx-border-radius: 15px;
+    -fx-border-color: white;
+    -fx-border-width: 0.2;
+}
+
+.login-button:hover{
+    -fx-background-color: yellow;
+    -fx-cursor: hand;
+    -fx-border-color: azure;
+}
+.line-textfield{
+    -fx-background-color: transparent;
+    -fx-border-color: #b0b0b0;
+    -fx-border-width: 0 0 2 0;
+    -fx-font-size: 14px;
+    -fx-padding: 8 5 8 5;
+    -fx-text-fill: white;
+}
+
+.line-textfield:focused{
+    -fx-border-color: #5fa6a6;
+}
+
